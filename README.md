@@ -1,4 +1,3 @@
-# College_project
 # School Result Comparison System 📊
 
 # 📌 Project Description
